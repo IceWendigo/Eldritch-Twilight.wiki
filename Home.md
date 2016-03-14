@@ -20,16 +20,18 @@ The Stygian creatures include :
 * _Fungal Mound_, a fungal spire that Stygian creature can merge into or out of (the smaller fungal growth multiply on the map and can potentially grow into a Fungal Mound) [vulnerable to Molotov Cocktails]
 
 Stygian mutations:
-Green Salve: healing
-Sap Venom: Slows victim and damage over time
-Fungal Venom: Turns human victim into Fungal Zombie.
-Stygian Venom: Deadly for Chthonian Demons.
-Spew Spores: short range attack Deadly for Chthonian
-Spore Burst: Suicide radius attack small creature kills larger enemy
-Spore Colony : morph into a fungal growth
-Spit Thorn : medium range attack
-Secretions: reduces acid damage by 50%
-Retardant Moss: reduces fire damage by 50% (and normal damage by 10%)
+
+*Green Salve: healing
+*Sap Venom: Slows victim and damage over time
+*Fungal Venom: Turns human victim into Fungal Zombie.
+*Stygian Venom: Deadly for Chthonian Demons.
+*Spew Spores: short range attack Deadly for Chthonian
+*Spore Burst: Suicide radius attack small creature kills larger enemy
+*Spore Colony : morph into a fungal growth
+*Spit Thorn : medium range attack
+*Secretions: reduces acid damage by 50%
+*Ablative Moss: reduces fire damage by 50% (and normal damage by 10%)
+
 
 **CHTHONIANS**: The Chthonian faction are horrible arachnids that burrow underground and often burst out of the ground when the sun sets. They are most active from the twilight of dusk to the early evening. They are sometimes encountered near meteorite impact sites. One survivor claims he saw a meteorite stone morph into a demonic arachnid. These creatures are usually attracted to vibrations, electric light and radio signals. Some Chthonian hatchlings can paralyse a human host to infest it. The infested victim morphs into an organic cocoon, from which a larger breed such as a Lurker demon emerges. These creatures are somewhat resistant to fire and immune to radiation, but quite vulnerable to the Stygian venom (creatures from the infectious fog dwelling faction). Some of the Chthonian creatures can be radioactive and some can spit streams of fiery plasma.
 The Chthonians include :
@@ -39,15 +41,16 @@ The Chthonians include :
 * _Queen_, a horse sized arachnid that can lay the eggs from which hatchlings can emerge [vulnerable to pipe bombs]
 
 Chthonian Mutations:
-Consume: allows a creature to heal or grow by consuming a human corpse.
-Infest: allows hatchlings to consume a living human and morph into a larger breed.
-Spit Acid: medium range attack effective against Stygian
-Spew Plasma: Short range attack Deadly for Stygian
-Fire Blast: Suicide radius attack allows small creature to kill larger one
-Tunneling: Travel undergroud.
-Crysalis: Morph into a Queen (predator only).
-Acid Blood: Reduces Venom damage by 50%
-Carapace: Reduces Spore damage by 50% (and normal damage by 10%)
+
+*Consume: allows a creature to heal or grow by consuming a human corpse.
+*Infest: allows hatchlings to consume a living human and morph into a larger breed.
+*Spit Acid: medium range attack effective against Stygian
+*Spew Plasma: Short range attack Deadly for Stygian
+*Fire Blast: Suicide radius attack allows small creature to kill larger one
+*Tunneling: Travel undergroud.
+*Crysalis: Morph into a Queen (predator only).
+*Acid Blood: Reduces Venom damage by 50%
+*Carapace: Reduces Spore damage by 50% (and normal damage by 10%)
 
 
 The unnatural events that have caused the collapse of human civilisation have also caused rifts from which other types of entities emerge into our world such as the mysterious Outsiders. 
