@@ -21,3 +21,17 @@
 *  **Arcanium Meteorite** : Resource for the inhuman horrors and component for paranormal items.  
 *  **Muru Mushroom** : Antidote versus venom and spores. If left unpicked more will grow 1-2-3 (unless picked by another survivor)
 *  **Red Berries** : spawned in Brush or Bush, increases vitality. If left unpicked more will grow 1-2-3 (unless picked by another survivor)
+
+
+
+## Ambiance 
+
+### Fog
+At the end of each night, Fog sets in and covers the map until the afternoon. Fog reduces visibility (range) and makes _HUD pointers_ disappear (**N**:North[3D only], **H**:Hideout, **O**:Objective). Any hidden Stygian monster emerge from hiding to wait or lurk on the map when the Fog period begins.
+
+### Afternoon
+After the Fog dissipates visibility is normal and _HUD pointers_ appear which make's it easier to find your way.
+
+### Night
+When night settles in Visibility is reduced and _HUD pointers_ disappear unless using a Torch or other source of light.
+Any hidden Chthonian monster emerge from hiding to wait or lurk on the map when the Night period begins.
