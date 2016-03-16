@@ -40,7 +40,7 @@ The Chthonians creatures include :
 * _Hatchling_, a cat sized alien arachnid (it can cocoon a human or corpse to morph into a Lurker)[vulnerable to makeshift weapons] _Clue_: "_The body appears to have been bitten by a creature's fangs._"
 * _Lurker_, a wolf sized arachnid (it can cocoon a human or corpse to morph into a Predator)[vulnerable to lethal weapons] _Clue_: "_The body has been mauled._"
 * _Predator_, a velociraptor sized insectoid [vulnerable to special weapons] _Clue_: "_The body appears to have been mauled and partially eaten by a large creature._" (usually a Predator devours the entire body and no corpse is left)
-* _Queen_, a horse sized arachnid that can lay the eggs from which hatchlings can emerge [vulnerable to pipe bombs] _Clue_: "_The body appears to have been mauled by a large creature and the head is missing._" (usually a Queens devours the entire body starting with the head and no corpse is left)
+* _Queen_, a horse sized arachnid that can lay the eggs from which hatchlings can emerge [vulnerable to Dynamite] _Clue_: "_The body appears to have been mauled by a large creature and the head is missing._" (usually a Queens devours the entire body starting with the head and no corpse is left)
 
 Chthonian Mutations:
 
