@@ -14,9 +14,9 @@ You will not die from starvation directly, though being deprived of food and wat
 
 **STYGIANS**: The Stygian faction are infectious lovecraftian abominations related to the fungal vegetation taking root. Some of these creatures can emerge from the strange fungal growth that are gradually multiplying on the island or from a Spore Colony. They are more active during the morning Fog and are mostly attracted to sound as well as the scent of blood or rotting flesh. Some of these creatures can infect humans and corpses and mutate them into Fungal Zombies. The slow movement speed of Fungal Zombies and Gorgons (Demonic worms), is somewhat offset by their ability to sense and ambush lifeforms in the fog and by venoms that slow-down enemies. In some cases a scratched and infected human can run away, but transform into a Fungal Zombie if no antidote is used. Their Stygian venom is particularly potent against all Chthonian demons.
 The Stygian creatures include :
-* _Medusa Moth_, a raven sized venomous flying creature with tentacles (some Medusa Moth can inject a human or corpse with a virulent mutagenic infection that will morph the human or corpse into a Fungal Zombie unless an antidote is used in time) [vulnerable to makeshift weapons]
-* _Fungal Zombie_, a human with fungal growth (from infected human or human corpse) [vulnerable to lethal weapons]
-* _Gorgon_, a tiger sized worm with tentacles around the mouth [vulnerable to special weapons]
+* _Medusa Moth_, a raven sized venomous flying creature with tentacles (some Medusa Moth can inject a human or corpse with a virulent mutagenic infection that will morph the human or corpse into a Fungal Zombie unless an antidote is used in time) [vulnerable to makeshift weapons] _Clue_: "_The body appears to have been stung by a venomous thing that's much larger than a wasp._"
+* _Fungal Zombie_, a human with fungal growth (from infected human or human corpse) [vulnerable to lethal weapons] _Clue_: "_The body has been lacerated by claws._"
+* _Gorgon_, a tiger sized worm with tentacles around the mouth [vulnerable to special weapons] _Clue_: "_The body has been partially devoured._"  (usually a Gorgon devours the entire body and no corpse is left)
 * _Spore Colony_, a fungal spire that Stygian creature can merge into or out of (the smaller fungal growth multiply on the map and can potentially grow into a Spore Colony) [vulnerable to Molotov Cocktails]
 
 Stygian mutations:
@@ -37,10 +37,10 @@ A Spore Colony can gradually unlock mutations, once unlocked in a given Spore Co
 **CHTHONIANS**: The Chthonian faction are horrible subterranean arachnids and arthropods that were initially sighted near fallen meteorites. They burrow underground and often burst out of the ground when the sun sets. They are most active from the twilight of dusk to the early evening. They are sometimes encountered near meteorite impact sites. One survivor claims he saw a meteorite stone morph into a demonic arachnid. These creatures are usually attracted to vibrations(running, digging), electric light and radio signals. Some Chthonian hatchlings can paralyse a human host to infest it. The infested victim morphs into an organic cocoon, from which a larger breed such as a Lurker demon emerges. These creatures are somewhat resistant to fire and immune to radiation, but quite vulnerable to the Stygian venom (creatures from the infectious fog dwelling faction). Some of the Chthonian creatures can be radioactive and some can spit streams of fiery plasma.
 The Chthonians creatures include :
 * _Egg_, looks like a rock or a meteorite and is difficult to break without a pick. Chthonian Eggs, which can sometimes fall from the sky or can be laid by a Chthonian Queen, can morph into a Hatchling arachnid.
-* _Hatchling_, a cat sized alien arachnid (it can cocoon a human or corpse to morph into a Lurker)[vulnerable to makeshift weapons]
-* _Lurker_, a wolf sized arachnid (it can cocoon a human or corpse to morph into a Predator)[vulnerable to lethal weapons]
-* _Predator_, a velociraptor sized insectoid [vulnerable to special weapons]
-* _Queen_, a horse sized arachnid that can lay the eggs from which hatchlings can emerge [vulnerable to pipe bombs]
+* _Hatchling_, a cat sized alien arachnid (it can cocoon a human or corpse to morph into a Lurker)[vulnerable to makeshift weapons] _Clue_: "_The body appears to have been bitten by a creature's fangs._"
+* _Lurker_, a wolf sized arachnid (it can cocoon a human or corpse to morph into a Predator)[vulnerable to lethal weapons] _Clue_: "_The body has been mauled._"
+* _Predator_, a velociraptor sized insectoid [vulnerable to special weapons] _Clue_: "_The body appears to have been mauled and partially eaten by a large creature._" (usually a Predator devours the entire body and no corpse is left)
+* _Queen_, a horse sized arachnid that can lay the eggs from which hatchlings can emerge [vulnerable to pipe bombs] _Clue_: "_The body appears to have been mauled by a large creature and the head is missing._" (usually a Queens devours the entire body starting with the head and no corpse is left)
 
 Chthonian Mutations:
 
