@@ -16,7 +16,7 @@
 
 ## Thrown Ordinance (Crafted)
 
-**Molotov Cocktail**: Gas(rare) + Empty Bottle(common),  _Damage_:-40HP & -1HP/sec~50sec, x2 vs Large(ex:Gorgon), +50% vs Stygian, Chthonian are immune, Destroys medium Fungal Growth, Destroys Corpse, _Clue_: "The remains have been burned beyond recognition"
+**Molotov Cocktail**: Gas(rare) + Empty Bottle(common),  _Damage_:-40HP & -1HP/sec~50sec, x2 vs Large(ex:Gorgon), x2 vs Stygian, Chthonian are immune, Destroys medium Fungal Growth, Destroys Corpse, _Clue_: "The remains have been burned beyond recognition"
 
 **Dynamite**: Blackpowder(rare) + paper roll(common),  _Damage_:-90HP, x2 vs Large(ex:Gorgon, Predator), Blinds Stygians, Destroys Queen, Destroys Corpse,  _Clue_: "The remains have been blown appart"
 
