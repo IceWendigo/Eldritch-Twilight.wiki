@@ -1,4 +1,4 @@
-## LORE (Behind the Scene)
+
 
 **CULTS**: Dark corners of secluded areas conceal clues suggesting that Occult lore foreshadowed the Invasion. Ancient texts by forgotten practitioners of the dark arts, describe the very demons now lurking in the ruins. Investigations may reveal that certain Cults, have been awaiting and preparing for the apocalyptic arrival for some time. Such cults have established hidden Shelters with valuable Occult Tomes and supplies. In the shadows of civilization, these cults appear to have fought a covert war against each other for ages while setting the stage for the arrival of their respective deity. Some of the survivors could be deceitful Lovecraftian Cultists, secretly worshipping the elder entities that now threaten the last remnants of humanity.
 
