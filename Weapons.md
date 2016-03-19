@@ -1,14 +1,16 @@
 ## Melee Weapons
 
-**Staff**/Club: better than nothing. Useful against critters. _Damage_: -15HP, _Splash-back_: No, _Noise_: No, _Special_: No, _Clue_: "The corpse displays bludgening wounds"
+**Vitality Damage Bonus**: Melee weapons benefit from a +1 damage bonus for each 10 points of Vitality. At Maximum vitality (100) its a +10 damage bonus per hit.
 
-**Knife**: Effective against critters (but its messy)   _Damage_:-25HP. _Splash-back_: Yes (blood stain trace, chance of infection). _Noise_: No, _Special_: Poison, Silver, Arcane, _Clue_: "Slashing wounds can be seen on the corpse"
+**Staff**/Club: better than nothing. Useful against critters. _Damage_: -15HP, Fatigue: -1 Vitality, _Splash-back_: No, _Noise_: No, _Special_: No, _Clue_: "The corpse displays bludgening wounds"
 
-**Torch**: Useful against critters and some lesser demons.  _Damage_:-20HP vs humans and animals(-25HP vs Stygians, -15HP vs Chthonians),  _Splash-back_: No, _Noise_: No, _Special_: No, _Clue_: "Burns and bludegening wounds can be seen on the corpse"
+**Knife**: Effective against critters (but its messy)   _Damage_:-25HP. Fatigue: -1 Vitality, _Splash-back_: Yes (blood stain trace, chance of infection). _Noise_: No, _Special_: Poison, Silver, Arcane, _Clue_: "Slashing wounds can be seen on the corpse"
 
-**Axe** : effective against lesser demons (but its messy)  _Damage_:-50HP. _Splash-back_: Yes (blood stain trace, chance of infection), _Noise_: No, _Special_: Poison, Silver, Arcane, _Clue_: "Deep wounds appear to have been caused by a heavy object"
+**Torch**: Useful against critters and some lesser demons.  _Damage_:-20HP vs humans and animals(-25HP vs Stygians, -15HP vs Chthonians), Fatigue: -1 Vitality, _Splash-back_: No, _Noise_: No, _Special_: No, _Clue_: "Burns and bludegening wounds can be seen on the corpse"
 
-## Ranged Weapons
+**Axe** : effective against lesser demons (but its messy)  _Damage_:-45HP. Fatigue: -3 Vitality, _Splash-back_: Yes (blood stain trace, chance of infection), _Noise_: No, _Special_: Poison, Silver, Arcane, _Clue_: "Deep wounds appear to have been caused by a heavy object"
+
+## Ranged Weapons (no fatigue cost)
 
 **Gun** : useful against Lesser demons if you have ammo (but it makes noise).  _Damage_:-35HP/bullet, _Splash-back_: No, _Noise_: Yes, _Special_: No. _Ammo_: Scavenged(uncommon) or crafted(rare components). _Clue_: "Gun shot wounds can be seen on the body"
 
