@@ -1,4 +1,8 @@
 
+"_The oldest and strongest emotion of mankind is fear, and the oldest and strongest kind of fear is fear of the unknown_"
+- H.P. Lovecraft
+
+Note: The information here is mostly intended for game developers, contributors and people interested in the project. Part of the Lore will be discovered by players as they play along and interact with NPCs, find clues and unearth Tomes of Lore. The average survivors the players will meet will not be referring to the monsters as "_Stygians_" and "_Chthonians_" but will be using language like "_flying thing_", "_Demon_", "_Monster_",  "_Horrible worm_" "_Demonic spider_" etc.
 
 **CULTS**: Dark corners of secluded areas conceal clues suggesting that Occult lore foreshadowed the Invasion. Ancient texts by forgotten practitioners of the dark arts, describe the very demons now lurking in the ruins. Investigations may reveal that certain Cults, have been awaiting and preparing for the apocalyptic arrival for some time. Such cults have established hidden Shelters with valuable Occult Tomes and supplies. In the shadows of civilization, these cults appear to have fought a covert war against each other for ages while setting the stage for the arrival of their respective deity. Some of the survivors could be deceitful Lovecraftian Cultists, secretly worshipping the elder entities that now threaten the last remnants of humanity.
 
