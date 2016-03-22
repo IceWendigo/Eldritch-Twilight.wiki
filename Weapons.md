@@ -8,7 +8,10 @@
 
 **Torch**: Useful against critters and some lesser demons.  _Damage_:-20HP vs humans and animals(-25HP vs Stygians, -15HP vs Chthonians), Fatigue: -1 Vitality, _Splash-back_: No, _Noise_: No, _Special_: No, _Clue_: "Burns and bludegening wounds can be seen on the corpse"
 
-**Axe** : effective against lesser demons (but its messy)  _Damage_:-40HP. Fatigue: -3 Vitality, _Splash-back_: Yes (blood stain trace, chance of infection), _Noise_: No, _Special_: Poison, Silver, Arcane, _Clue_: "Deep wounds appear to have been caused by a heavy object"
+**Axe** : effective against lesser demons (but its messy)  _Damage_:-40HP. Fatigue: -3 Vitality, _Splash-back_: Yes (blood stain trace, chance of infection), _Noise_: No, _Special_: Poison, Silver, Arcane, Terrain Action: Cut Tree(100HP, spawns Wood), _Clue_: "Deep wounds appear to have been caused by a heavy object"
+
+**Pickaxe** : effective against lesser demons (but its messy)  _Damage_:-40HP. Fatigue: -3 Vitality, _Splash-back_: Yes (blood stain trace, chance of infection), _Noise_: No, _Special_: Poison, Terrain Action: Break Rock(100HP, breaks rock terrain, stone or Chthonian egg), _Clue_: "Deep wounds appear to have been caused by a heavy piercing object"
+
 
 ## Ranged Weapons 
 
@@ -20,7 +23,7 @@
 
 **Molotov Cocktail**: Gas(rare) + Empty Bottle(common),  _Damage_:-40HP & -1HP/sec~50sec, x2 vs Large(ex:Gorgon), x2 vs Stygian, Chthonian are immune, Destroys medium Fungal Growth, Destroys Corpse, _Clue_: "The remains have been burned beyond recognition"
 
-**Dynamite**: Blackpowder(rare) + paper (common),  _Damage_:-90HP, x2 vs Large(ex:Gorgon, Predator), Blinds Stygians, Destroys Queen, Destroys Corpse,  _Clue_: "The remains have been blown appart"
+**Dynamite**: Blackpowder(rare) + paper (common),  _Damage_:-90HP, x2 vs Large(ex:Gorgon, Predator), Blinds Stygians, Destroys Queen, Destroys Corpse, Destroys several types of terrain featues, _Clue_: "The remains have been blown appart"
 
 **EMPDevice**:  Battery(uncommon) + Magnet(uncommon),  _Damage_:None, Blinds Chthonians within radius
 _Clue_: None.
