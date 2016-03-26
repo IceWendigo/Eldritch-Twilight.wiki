@@ -3,7 +3,7 @@
 * Players have a maximum of **100** Health.
 * When a player is _wounded_ Health is reduced.
 * Health is gradually regained over time when a character has _Vitality above 0_ and is slowly drained when a character is _Bleeding_ (3 scratch symbol) or _Poisoned_. 
-* _Bandages_ can be expended to stop bleeding state and restore 5 Health, while _Muru Mushrooms_ and _Antidote Potions_ can negate the poison state.
+* _Bandages_ can be expended to stop bleeding state and restore (0-6) Health, while _Muru Mushrooms_ and _Antidote Potions_ can negate the poison state.
 * **0**: When Health reaches 0, the character falls down  and will be dead shortly (about 30 sec count down) unless healed by another character.
 * Health Potions restore Health.
 
