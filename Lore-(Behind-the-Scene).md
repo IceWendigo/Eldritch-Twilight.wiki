@@ -2,9 +2,9 @@
 "_The oldest and strongest emotion of mankind is fear, and the oldest and strongest kind of fear is fear of the unknown_"
  H.P. Lovecraft
 
-Note: The information here is mostly intended for game developers, contributors and people interested in the project. Part of the Lore will be discovered by players as they play along and interact with NPCs, find clues and unearth Tomes of Lore. The average survivors the players will meet will not be referring to the monsters as "_Stygians_" and "_Chthonians_" but will be using language like "_flying thing_", "_Demon_", "_Monster_",  "_Horrible worm_" "_Demonic spider_" etc. Only Tomes and characters versed in the Occult will use the Occult names of the demons.
+Note: The information here is mostly intended for game developers, contributors and people interested in the project. Part of the Lore will be discovered by players as they play along and interact with NPCs, find clues and unearth Tomes of Lore. The average survivors the players will meet will not be referring to the monsters as "_Stygians_" and "_Chthonians_" but will be using language like "_flying thing_", "_Demon_", "_Monster_",  "_Horrible worm_" "_Demonic spider_" etc. Only Tomes and characters versed in the Occult will use the Occult names of the demons. Occult sources such as ancient Tomes provide valuable concealed information about the creatures although they are often tainted by ancient or religious interpretations  (it is more typical for ancient texts to refer to the alien creatures as 'Demons' or 'Demon Gods');
 
-**CULTS**: Dark corners conceal clues suggesting that Occult lore foreshadowed the Invasion. Ancient texts by forgotten practitioners of the dark arts, describe the very demons now lurking in the ruins as well as dark rituals to facilitate their arrival. Investigations may reveal that certain  Cults have been secretly preparing, establishing hidden Shelters with valuable Occult Tomes and supplies.  Some of the survivors could be deceitful Lovecraftian Cultists, secretly worshipping the elder entities that now threaten the last remnants of humanity.
+**CULTS**: Dark corners conceal clues suggesting that Occult lore foreshadowed the Invasion. Ancient texts by forgotten practitioners of the dark arts, describe the very demons now lurking in the ruins as well as dark rituals to facilitate their arrival. Investigations may reveal that certain  Cults have been secretly preparing, establishing hidden Shelters with valuable Occult Tomes and supplies. In the shadows of civilization, these cults appear to have fought a covert war against each other, sometimes summoning demons to eliminate suspected members of rival cults that had failed to remain undetected. Some of the survivors could be deceitful Lovecraftian Cultists, secretly worshipping the elder entities that now threaten the last remnants of humanity.
 
 ![](http://www.terrantwilight.com/images/StygianSymbol.png) **STYGIANS**: The Stygian faction are infectious lovecraftian abominations related to the fungal vegetation taking root. Some of these creatures can emerge from the strange fungal growth that are gradually multiplying on the island or from a Spore Colony. They are more active during the morning Fog and are mostly attracted to sound as well as the scent of blood or rotting flesh. Some of these creatures can infect humans and corpses and mutate them into Fungal Zombies. The slow movement speed of Fungal Zombies and Gorgons (Demonic worms), is somewhat offset by their ability to sense and ambush lifeforms in the fog and by venoms that slow-down enemies. In some cases a scratched and infected human can run away, but transform into a Fungal Zombie if no antidote is used. Their Stygian venom is particularly potent against all Chthonian demons.
 The Stygian creatures include :
@@ -25,6 +25,7 @@ Stygian mutations:
 * Spit Thorn : medium range attack
 * Secretions: reduces acid damage (by 50%)
 * Ablative Moss: reduces fire damage (by 50% and normal damage by 10%)
+* Absorb Human (advanced/expansion): Allows a Fungal Zombie to consume a human victim and mimic the appearance of this human enabling it to wander around as as an apparent survivor.
 
 A Spore Colony can gradually unlock mutations, once unlocked in a given Spore Colony, a creature spawning or merging with this specific Spore Colony can activate the mutation (costs Essence resource to unlock and to activate). Some Fungal Growth can metabolise a mutation and become more dangerous for the unwary. 
 
@@ -47,6 +48,7 @@ Chthonian Mutations:
 * Chrysalis: Morph into a Queen (predator only).
 * Acid Blood: Reduces Venom damage (by 50%)
 * Carapace: Reduces Spore damage (by 50% and normal damage by 10%)
+* Parasite (advanced/expansion): allows a Hatchling to latch itself on and control a human host in order to wander as an apparent human survivor.
 
 A Chthonian Queen can gradually unlock mutations, once unlocked in a given Chthonian Queen, a creature spawning from an Egg laid by this specific Queen can activate the mutation (costs Essence resource to unlock and to activate).
 
