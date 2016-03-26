@@ -18,7 +18,7 @@
 ### Spawned Surface Elements:
 *  **Fungal Growth** : small, medium, large, Spore Colony.
 *  **Chthonian Egg**
-*  **Arcanium Meteorite** : Resource for the inhuman horrors and component for paranormal items.  
+*  **Arcane Metal Meteorite** : Arcane metal (or Arcanium) is a resource for the inhuman horrors and component to craft obscure Arcane items thought to have paranormal properties.  
 *  **Muru Mushroom** : Antidote versus venom and spores. If left unpicked more will grow 1-2-3 (unless picked by another survivor)
 *  **Red Berries** : spawned in Brush or Bush, increases vitality. If left unpicked more will grow 1-2-3 (unless picked by another survivor)
 
