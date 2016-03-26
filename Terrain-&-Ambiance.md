@@ -27,11 +27,11 @@
 ## Ambiance 
 
 ### Fog
-At the end of each night, Fog sets in and covers the map until the afternoon. Fog reduces visibility (range) and makes _HUD pointers_ disappear (**N**:North[3D only], **H**:Hideout, **O**:Objective). Any hidden Stygian monster emerge from hiding to wait or lurk on the map when the Fog period begins.
+At the end of each night, Fog sets in and covers the island map until the afternoon. Fog reduces visibility (range) and makes _HUD pointers_ disappear (**N**:North[3D only], **H**:Hideout[designated by the player], **O**:Objective[waypoint designated by the player or activated by a mission objective/dialogue/quest]). Any hidden Stygian monster emerge from hiding to wait or lurk on the map when the Fog period begins. They occasionally make faint frightful noises (buzzing[medusa moth], moan[Fungal Zombie], gurgle[Gorgon]) which can alert the player to the danger of their presence, and although they dont move very fast they can track a human while remaining unseen and follow their prey in the fog until they catch up to them(specially if survivor has traces of blood or have recently searched a dead body).
 
 ### Afternoon
-After the Fog dissipates visibility is normal and _HUD pointers_ appear which make's it easier to find your way.
+After the Fog dissipates visibility is normal and _HUD pointers_ appear which make's it easier to find your way and easier to spot monsters or survivors from a distance.
 
 ### Night
 When night settles in Visibility is reduced and _HUD pointers_ disappear unless using a Torch or other source of light.
-Any hidden Chthonian monster emerge from hiding to wait or lurk on the map when the Night period begins.
+Any hidden Chthonian monster emerge from hiding to wait or lurk on the map when the Night period begins. Chthonians have many eyes which glow with a faint coloured hue in the dark of night. They can easily see their surroundings at night and even in total darkness when in caves and underground areas.
