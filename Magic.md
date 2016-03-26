@@ -1,4 +1,4 @@
-As players start there will likely be no apparent signs that magic is part of the world. As players explore, they will find in Tomes strange references about _Occult Rituals_ that can be performed with Tomes, about _Sorcery_ that can only be performed by practitioners endowed with _Demon Blood_ or _Stygian Blood_, as well as _Arcane Magic_ that requires an _Arcanium_ focus item. Practitioners can only perform spells they find in Tomes and each spell is separate. 
+As players start there may be initially no apparent signs that occult powers are part of the world. As players explore, they will find in Tomes strange references about _Occult Rituals_ that can be performed with Tomes, about _Sorcery_ that can only be performed by practitioners endowed with _Demon Blood_ or _Stygian Blood_, as well as _Arcane Magic_ that requires an _Arcanium_ focus item. Practitioners can only perform spells they find in Tomes and each spell is separate. 
 
 
 ## OCCULT RITUALS
