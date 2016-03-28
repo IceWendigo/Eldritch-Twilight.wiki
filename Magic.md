@@ -10,7 +10,7 @@ As players start there may be initially no apparent signs that occult powers are
 * Repel, Summon, Control Fungal Zombie
 * Repel, Summon, Control Gorgon
 * Repel, Summon, Control Hatchling
-* Repel, Summon, Control Lurker
+* Repel, Summon, Control Prowler
 * Repel, Summon, Control Predator
 
 
@@ -18,15 +18,14 @@ As players start there may be initially no apparent signs that occult powers are
 (Npc Priests of Chthon and Sorcerers)
 
 * Spawn Hatchling: (costs 5 Vitality and 10 Sanity) The Sorcerer morphs his flesh to spawn a Hatchling which he controls like a drone to scout an area. While controlling the Hatchling the Sorcerer is immobile and in a trance.
-* Lurker Form: (costs 10 Vitality and 20 Sanity) The Sorcerer morphs his body into a Lurker demon.
-* Predator Form: (costs 15 Vitality and 30 Sanity) The Sorcerer morphs his body into a Lurker demon.
+* Prowler Form: (costs 10 Vitality and 20 Sanity) The Sorcerer morphs his body into a Prowler demon.
+* Predator Form: (costs 15 Vitality and 30 Sanity) The Sorcerer morphs his body into a Predator demon.
 * Consume: (costs 5 Vitality and 10 Sanity) allows the sorcerer to heal (or grow if in demon form) by consuming a human corpse.
 * Infest: (costs 5 Vitality and 10 Sanity) allows a sorcerer's Hatchling drone to paralyse and consume a living human and morph into a larger breed.
 * Spit Acid: (costs 10 Vitality and 20 Sanity) medium range attack effective against Stygian
 * Spew Plasma: (costs 10 Vitality and 20 Sanity) Short range attack Deadly for Stygian
 * Fire Blast: (costs 10 Vitality and 20 Sanity) Suicide radius attack allows small creature to kill larger one
 * Tunnelling: (costs 10 Vitality and 20 Sanity) Travel underground.
-* [Chrysalis: (costs 15 Vitality and 30 Sanity) Morph into a Queen (predator only).]
 * Acid Blood: (costs 15 Vitality and 30 Sanity) Reduces Venom damage (by 50%)
 * Carapace: (costs 15 Vitality and 30 Sanity) Reduces Spore damage (by 50% and normal damage by 10%)
 
