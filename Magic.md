@@ -41,7 +41,7 @@ Idea for Selected Spell Icon:
 ## STYGIAN SORCERY
 (Npc Stygian Priests and Ovates)
 
-* Spawn Medusa Moth: (costs 5 Vitality and 10 Sanity) The Ovate morphs his flesh to spawn a Medusa Moth which he controls like a drone to scout an area. While controlling the Medusa Moth the Ovate's own body is immobile and in a trance.
+* Spawn Medusa Moth: (costs 5 Vitality and 10 Sanity) The Ovate morphs his flesh to spawn a Medusa Moth which he controls like a flying drone to scout an area. While controlling the Medusa Moth the Ovate's own body is immobile and in a trance.
 * Fungal Zombie Form: (costs 10 Vitality and 20 Sanity) The Ovate morphs his body into a Fungal Zombie demon.
 * Gorgon Form: (costs 15 Vitality and 30 Sanity) The Ovate morphs his body into a Gorgon demon.
 * Green Salve: (costs 5 Vitality and 10 Sanity) healing the Ovate can heal himself of another life form
