@@ -5,8 +5,7 @@ As players start there may be initially no apparent signs that occult powers are
 
 **Repel, Summon, Control**: for each specific type of Chthonian and Stygian demon there is a separate Repel(level 1), Summon(level 2), and Control spell(level 3). A Repel ritual (costs 5 Vitality and 10 Sanity) repels the creature and sets a random waypoint for it far away from the caster. A Summon ritual  (costs 10 Vitality and 20 sanity) gives the closest creature of the specified type a waypoint where the spell is performed, and if no creature is present causes one to spawn on the map giving it the ritual's location as a waypoint. A Control ritual (costs 15 Vitality and 30 sanity) allows the player to control such a monster within initial range and assume its point of view controlling it regardless of range but the player must cancel the spell to regain control of his own character.  
 
-Idea for Selected Spell Icon:
-![Spell Icon](http://www.eldritchtwilight.com/images/SpellIconExample.png)
+
 
 * Eldritch Circle (costs 5 Vitality and 10 Sanity) prevents paranormal Occult Creatures (non-terrestrial or extra-dimensional) from moving within a certain distance (ex: 10m radius) for a certain amount of time (mutated animals and monstrous beasts are not affected).
 * Repel, Summon, Control Medusa Moth
@@ -15,6 +14,11 @@ Idea for Selected Spell Icon:
 * Repel, Summon, Control Hatchling
 * Repel, Summon, Control Prowler
 * Repel, Summon, Control Predator
+
+
+Idea for Selected Spell Icon:
+![Spell Icon](http://www.eldritchtwilight.com/images/SpellIconExample.png)
+
 
 
 ## SORCERY 
