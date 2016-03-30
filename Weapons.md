@@ -6,7 +6,7 @@
 
 **Knife**: Effective against critters (but its messy)   _Damage_:-20HP. Fatigue: -1 Vitality, _Splash-back_: Yes (blood stain trace, chance of infection). _Noise_: No, _Special_: Poison, Silver, Arcane, _Clue_: "Slashing wounds can be seen on the corpse"
 
-**Torch**: Useful against critters and some lesser demons.  _Damage_:-20HP vs humans and animals(-25HP vs Stygians, -15HP vs Chthonians), Fatigue: -1 Vitality, _Splash-back_: No, _Noise_: No, _Special_: No, _Clue_: "Burns and bludegening wounds can be seen on the corpse"
+**Torch**: Useful against critters and some lesser demons.  _Damage_:-20HP vs humans and animals(-25HP vs Stygians, -10HP vs Chthonians), Fatigue: -1 Vitality, _Splash-back_: No, _Noise_: No, _Special_: No, _Clue_: "Burns and bludegening wounds can be seen on the corpse"
 
 **Axe** : effective against lesser demons (but its messy)  _Damage_:-40HP. Fatigue: -3 Vitality, _Splash-back_: Yes (blood stain trace, chance of infection), _Noise_: No, _Special_: Poison, Silver, Arcane, Terrain Action: Cut Tree(100HP, spawns Wood), _Clue_: "Deep wounds appear to have been caused by a heavy object"
 
