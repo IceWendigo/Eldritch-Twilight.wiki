@@ -24,7 +24,7 @@
 
 
 
-## Ambiance 
+## Environment 
 
 ### Fog
 At the end of each night, Fog sets in and covers the island map until the afternoon. Fog reduces visibility (range) and makes _HUD pointers_ disappear (**N**:North[3D only], **H**:Hideout[designated by the player], **O**:Objective[waypoint designated by the player or activated by a mission objective/dialogue/quest]). Any hidden Stygian monster emerge from hiding to wait or lurk on the map when the Fog period begins. They occasionally make faint frightful noises (buzzing[medusa moth], moan[Fungal Zombie], gurgle[Gorgon]) which can alert the player to the danger of their presence, and although they dont move very fast they can track a human while remaining unseen and follow their prey in the fog until they catch up to them(specially if survivor has traces of blood or have recently searched a dead body).
