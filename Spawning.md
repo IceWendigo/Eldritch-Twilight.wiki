@@ -2,7 +2,7 @@ One of the early MMORPG Ive played had fixed locations on the map where specific
 
 In order to have a more immersive game world, survivors and monsters would **spawn where they cannot be seen** and emerge from hiding, giving the impression they were already hiding(instead of materializing out of nowhere). 
 
-**NPC Survivors** spawn in **Hiding Spots** (ex:_Bushes_) and can eventually emerge from there. 
+**NPC Survivors** spawn in unoccupied **Hiding Spots** (ex:_Bushes_) and can eventually emerge from there. 
 
 **Chthonians** can **spawn below the ground**/surface where they are unseen and then emerge from the ground. 
  Hatchlings can also _Hive-spawn_ by morphing from **eggs** on the map, that can either fall from the sky on the exterior surface map as meteorites or be laid by a Queen (either on the surface or underground).  
