@@ -11,6 +11,7 @@ In order to have a more immersive game world, survivors and monsters would **spa
  Medusa Moth can also Hive-Spawn by emerging from a **Spore Colony**.
 
 **Hive Spawn vs Wandering Spawn**
+
 **Hive Spawn** refers to creatures that are **added by RTS AI with a resource cost** and that are **controlled as units by the Hive AI**, and so have strategic tasks such as protecting the base/nest/hive/Queen/Spore Colony, scouting, gathering resources(humans, corpses, Arcanium), patrolling in groups, attacking enemy monsters, and attacking enemy bases/spawn points.
 
 **Wandering Spawn** refers to creatures _that window dress the world_ like typical RPGs monsters, staying near **specific locations**(caves) or **spawned in a location by events**/missions/side-quests, or just wandering around during **specific periods**(fog, or at night like minecraft), all without being controlled by an RTS-like AI. These include out of control demon invaders such as feral Chthonians and feral Stygian monsters, as well as mutated earth beasts and other enemies (ex: Giant Rats, Mutants Raiders, etc).
