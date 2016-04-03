@@ -1,13 +1,17 @@
 
-"_The oldest and strongest emotion of mankind is fear, and the oldest and strongest kind of fear is fear of the unknown_"
+"_**The oldest and strongest emotion of mankind is fear, and the oldest and strongest kind of fear is fear of the unknown**_"
+
  H.P. Lovecraft
 
 
+Note: The information here is mostly intended for game developers, contributors and could spoil the mystery for players. Part of the Lore will be discovered by players as they play along and interact with NPCs, find clues and unearth Tomes of Lore. The average survivors the players will meet will not be referring to the monsters as "_Stygians_" and "_Chthonians_" but will be using language like "_flying thing_", "_Demon_", "_Monster_",  "_Horrible worm_" "_Demonic spider_" etc. Only Tomes and characters versed in the Occult will use the Occult names of the demons. Occult sources such as ancient Tomes provide valuable concealed information about the creatures although they are often tainted by ancient or religious interpretations  (it is more typical for ancient texts to refer to the alien creatures as 'Demons' or 'Demon Gods');
 
 
-Note: The information here is mostly intended for game developers, contributors and people interested in the project. Part of the Lore will be discovered by players as they play along and interact with NPCs, find clues and unearth Tomes of Lore. The average survivors the players will meet will not be referring to the monsters as "_Stygians_" and "_Chthonians_" but will be using language like "_flying thing_", "_Demon_", "_Monster_",  "_Horrible worm_" "_Demonic spider_" etc. Only Tomes and characters versed in the Occult will use the Occult names of the demons. Occult sources such as ancient Tomes provide valuable concealed information about the creatures although they are often tainted by ancient or religious interpretations  (it is more typical for ancient texts to refer to the alien creatures as 'Demons' or 'Demon Gods');
+
 
 **CULTS**: Dark corners conceal clues suggesting that Occult lore foreshadowed the Invasion. Ancient texts by forgotten practitioners of the dark arts, describe the very demons now lurking in the ruins as well as dark rituals to facilitate their arrival. Investigations may reveal that certain  Cults have been secretly preparing, establishing hidden Shelters with valuable Occult Tomes and supplies. In the shadows of civilization, these cults appear to have fought a covert war against each other, sometimes summoning or controlling demons to eliminate suspected members of rival cults that had failed to remain undetected. Some of the survivors could be deceitful Lovecraftian Cultists, secretly worshipping the elder entities that now threaten the last remnants of humanity or possibly controlling one of the demons lurking on the island. In time it may be possible for a player to not simply use occult spells to repel demons as a defensive measure, but to summon and control(play as in FPS mode) a monster as an offensive option for very dangerous missions. High Priests of Chthon, also known as _Sorcerers_, are said to possess the gift of _Demon Blood_ which enables them to alter their flesh to assume Chthonian mutations, spawn a _Hatchling_ or morph their body into a Chthonian demon. On the other hand, Stygian High Priests, also known as _Ovates_, are said to possess the gift of _Stygian Blood_ which enables them to alter their flesh to assume Stygian mutations, spawn a _Medusa Moth_ drone or morph their body into a Stygian demon.
+
+
 
 ![](http://www.terrantwilight.com/images/StygianSymbol.png) **STYGIANS**: The Stygian faction are infectious lovecraftian abominations related to the fungal vegetation taking root. Some of these creatures can emerge from the strange fungal growth that are gradually multiplying on the island or from a Spore Colony. They are more active during the morning Fog and are mostly attracted to sound as well as the scent of blood or rotting flesh. Some of these creatures can infect humans and corpses and mutate them into Fungal Zombies. The slow movement speed of Fungal Zombies and Gorgons (Demonic worms), is somewhat offset by their ability to sense and ambush lifeforms in the fog and by venoms that slow-down enemies. In some cases a scratched and infected human can run away, but transform into a Fungal Zombie if no antidote is used. Their Stygian venom is particularly potent against all Chthonian demons.
 
@@ -34,6 +38,9 @@ Stygian mutations:
 
 A Spore Colony can gradually unlock mutations, once unlocked in a given Spore Colony, a creature spawning or merging with this specific Spore Colony can activate the mutation (costs Essence resource to unlock and to activate). Some Fungal Growth can metabolise a mutation and become more dangerous for the unwary. 
 
+Other Stygian monsters not in the game include; Spawn of Hyggdrasil, a giant ravenous tree like horror that dwells in a fog dimension and is worshiped by Stygian priests.
+
+
 ![](http://www.terrantwilight.com/images/ChthonianSymbol.png) **CHTHONIANS**: The Chthonian faction are horrible subterranean arachnids and arthropods from beyond the void that were initially sighted near fallen meteorites. They burrow underground and often burst out of the ground when the sun sets. They are most active from the twilight of dusk to the early evening. They are sometimes encountered near meteorite impact sites. One survivor claims he saw a meteorite stone morph into a demonic arachnid. These creatures are usually attracted to vibrations(running, digging), electric light and radio signals but do not appear to be attracted to light from fire or natural light like bioluminescence (in the Eldritch Twilight game world setting, so far humans have not detected artifical patterns of radio signals in our galaxy, and incidently, most of Earth's surface has ceased to do emit artificial light and radio signals shortly after the invasion, several of the largest population centres that emitted the most artificial light were decimated by asteroid impacts while others were overrun by Chthonian demons). Some Chthonian hatchlings can paralyse a human host to infest it. The infested victim morphs into an organic cocoon, from which a larger breed such as a Lurker demon emerges. These creatures are somewhat resistant to fire and immune to radiation, but quite vulnerable to the Stygian venom (creatures from the infectious fog dwelling faction). Some of the Chthonian creatures can be radioactive and some can spit streams of fiery plasma.
 
 The Chthonians creatures include :
@@ -59,5 +66,6 @@ Chthonian Mutations:
 
 A Chthonian Queen can gradually unlock mutations, once unlocked in a given Chthonian Queen, a creature spawning from an Egg laid by this specific Queen can activate the mutation (costs Essence resource to unlock and to activate).
 
+Other Chthonian monsters not in the game include; Wurm a gigantic worm-like centipede and Sand Sharks which are centipedes that are larger than a large shark, these live below ground and only emerge from the ground to attack a prey.
 
-The unnatural events that have caused the collapse of human civilisation have also caused rifts from which other types of entities emerge into our world such as the mysterious Outsiders. 
+The unnatural events that have caused the collapse of human civilisation have also caused rifts from which other types of entities emerge into our world such as the mysterious Outsiders. In addition, the mutagenic plagues may have mutated normal animals into dire beasts.
