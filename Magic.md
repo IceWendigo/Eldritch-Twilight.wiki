@@ -17,7 +17,15 @@ As players start there may be initially no apparent signs that occult powers are
 
 
 Idea for Selected Spell Icon:
+
+
+
+![Spell Icon](http://www.eldritchtwilight.com/images/SummonProwler.png)
+
+
+
 ![Spell Icon](http://www.eldritchtwilight.com/images/SpellIconExample.png)
+
 
 
 
