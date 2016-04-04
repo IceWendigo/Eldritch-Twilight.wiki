@@ -13,7 +13,7 @@ Note: The information here is mostly intended for game developers, contributors 
 
 
 
-![](http://www.terrantwilight.com/images/StygianSymbol.png) **STYGIANS**: The Stygian faction are infectious lovecraftian abominations related to the fungal vegetation taking root. Some of these creatures can emerge from the strange fungal growth that are gradually multiplying on the island or from a Spore Colony. They are more active during the morning Fog and are mostly attracted to sound as well as the scent of blood or rotting flesh. Some of these creatures can infect humans and corpses and mutate them into Fungal Zombies. The slow movement speed of Fungal Zombies and Gorgons (Demonic worms), is somewhat offset by their ability to sense and ambush lifeforms in the fog and by venoms that slow-down enemies. In some cases a scratched and infected human can run away, but transform into a Fungal Zombie if no antidote is used. Their Stygian venom is particularly potent against all Chthonian demons.
+![](http://www.terrantwilight.com/images/StygianSymbol.png) **STYGIANS**: The Stygian faction are infectious lovecraftian abominations related to the fungal vegetation taking root. Some of these **amphibious** creatures can emerge from the strange fungal growth that are gradually multiplying on the island or from a Spore Colony. They are more active during the **morning** **Fog** and are mostly attracted to **sound**  as well as the scent of **blood** or rotting **corpses**. Some of these creatures can infect humans and corpses and mutate them into Fungal Zombies. The slow movement speed of Fungal Zombies and Gorgons (Demonic worms), is somewhat offset by their ability to sense and ambush lifeforms in the fog and by **venoms** that slow-down enemies. In some cases a scratched and infected human can run away, but transform into a Fungal Zombie if no antidote is used. Their Stygian venom is particularly potent against all Chthonian demons.
 
 The Stygian creatures include :
 
@@ -24,24 +24,24 @@ The Stygian creatures include :
 
 Stygian mutations:
 
-* Green Salve: healing (Heals 10HP/sec for 10 sec, multiple doses reset the timer)
-* Sap Venom: Slows victim and damage over time(5% of Base damage/sec for 30 sec[x2 vs Chthonian] and speed decreases by 50%, multiple doses reset the 30 sec countdown but do not stack)
-* Fungal Venom: Turns human victim into Fungal Zombie.(If no antidote is taken a human will turn into a fungal zombie after 120 sec even if dead,  multiple doses reduce the 120 sec countdown by 10 sec [same as Sap Venom vs Chthonian],)
-* Stygian Venom: Deadly for Chthonian Demons (same as Sap Venom, but Chthonians have a 50% of dropping dead per dose).
-* Spew Spores: short range attack Deadly for Chthonian (10% of Base damage/sec for 30 sec[x3 vs Chthonian] @ 10m, multiple doses reset the 30 sec countdown but do not stack)
-* Spore Burst: Suicide radius attack small creature kills larger enemy
-* Fungal Growth : morph into a fungal growth (a fully grown fungal growth can become a Spore Colony)
-* Spit Thorn : medium range attack (80% of Base damage @ 200m)
-* Secretions: reduces acid damage (by 50%)
-* Ablative Moss: reduces fire damage (by 50% and normal damage by 5 HP)
-* Absorb Human (advanced/expansion): Allows a Fungal Zombie to consume a human victim and mimic the appearance of this human, enabling it to wander around as as an apparent survivor (the Fungal Zombie merges with the human and disappears but takes control of the human character which is considered dead).
+* _Green Salve_: healing (Heals 10HP/sec for 10 sec, multiple doses reset the timer)
+* _Sap Venom_: Slows victim and damage over time(5% of Base damage/sec for 30 sec[x2 vs Chthonian] and speed decreases by 50%, multiple doses reset the 30 sec countdown but do not stack)
+* _Fungal Venom_: Turns human victim into Fungal Zombie.(If no antidote is taken a human will turn into a fungal zombie after 120 sec even if dead,  multiple doses reduce the 120 sec countdown by 10 sec [same as Sap Venom vs Chthonian],)
+* _Stygian Venom_: Deadly for Chthonian Demons (same as Sap Venom, but Chthonians have a 50% of dropping dead per dose).
+* _Spew Spores_: short range attack Deadly for Chthonian (10% of Base damage/sec for 30 sec[x3 vs Chthonian] @ 10m, multiple doses reset the 30 sec countdown but do not stack)
+* _Spore Burst_: Suicide radius attack small creature kills larger enemy
+* _Fungal Growth_ : morph into a fungal growth (a fully grown fungal growth can become a Spore Colony)
+* _Spit Thorn_ : long range attack (80% of Base damage @ 200m)
+* _Secretions_: reduces acid damage (by 50%)
+* _Ablative Moss_: reduces fire damage (by 50% and normal damage by 5 HP)
+* _Absorb Human_ (advanced/expansion): Allows a Fungal Zombie to consume a human victim and mimic the appearance of this human, enabling it to wander around as as an apparent survivor (the Fungal Zombie merges with the human and disappears but takes control of the human character which is considered dead).
 
 A Spore Colony can gradually unlock mutations, once unlocked in a given Spore Colony, a creature spawning or merging with this specific Spore Colony can activate the mutation (costs Essence resource to unlock and to activate). Some Fungal Growth can metabolise a mutation and become more dangerous for the unwary. 
 
 Other Stygian monsters not in the game include; Spawn of Hyggdrasil, a giant ravenous tree like horror that dwells in a fog dimension and is worshiped by Stygian priests.
 
 
-![](http://www.terrantwilight.com/images/ChthonianSymbol.png) **CHTHONIANS**: The Chthonian faction are horrible subterranean arachnids and arthropods from beyond the void that were initially sighted near fallen meteorites. They burrow underground and often burst out of the ground when the sun sets. They are most active from the twilight of dusk to the early evening. They are sometimes encountered near meteorite impact sites. One survivor claims he saw a meteorite stone morph into a demonic arachnid. These creatures are usually attracted to vibrations(running, digging), electric light and radio signals but do not appear to be attracted to light from fire or natural light like bioluminescence (in the Eldritch Twilight game world setting, so far humans have not detected artifical patterns of radio signals in our galaxy, and incidently, most of Earth's surface has ceased to do emit artificial light and radio signals shortly after the invasion, several of the largest population centres that emitted the most artificial light were decimated by asteroid impacts while others were overrun by Chthonian demons). Some Chthonian hatchlings can paralyse a human host to infest it. The infested victim morphs into an organic cocoon, from which a larger breed such as a Lurker demon emerges. These creatures are somewhat resistant to fire and immune to radiation, but quite vulnerable to the Stygian venom (creatures from the infectious fog dwelling faction). Some of the Chthonian creatures can be radioactive and some can spit streams of fiery plasma.
+![](http://www.terrantwilight.com/images/ChthonianSymbol.png) **CHTHONIANS**: The Chthonian faction are horrible **subterranean** arachnids and arthropods from beyond the void that were initially sighted near fallen meteorites. They burrow underground and often burst out of the ground when the sun sets. They are most active from the twilight of dusk to the **early night**. They are sometimes encountered near **meteorite** impact sites. One survivor claims he saw a meteorite stone morph into a demonic arachnid. These creatures are usually attracted to **vibrations**(running, digging), as well as artificial emissions such as **electric light** and **radio signals**, but do _not_ appear to be attracted to light from fire or natural light like bioluminescence (in the Eldritch Twilight game world setting, so far humans have not detected artificial patterns of radio signals in our galaxy, and coincidently, most of Earth's surface has ceased to do emit artificial light and radio signals shortly after the invasion, several of the largest population centres that emitted the most artificial light were decimated by asteroid impacts while others were overrun by Chthonian demons). Some Chthonian hatchlings can paralyse a human host to infest it. The infested victim morphs into an organic cocoon, from which a larger breed such as a Prowler demon emerges. These creatures are somewhat **resistant to fire** and **immune to radiation**, and are able to survive in space, but are quite **vulnerable to Stygian venom** (creatures from the infectious fog dwelling faction). Some of the Chthonian creatures can be radioactive and some can spit streams of fiery plasma.
 
 The Chthonians creatures include :
 
@@ -53,16 +53,16 @@ The Chthonians creatures include :
 
 Chthonian Mutations:
 
-* Consume: allows a creature to heal or grow by consuming a human corpse.
-* Infest: allows Hatchlings to paralyse and consume a living human and morph into a larger breed.
-* Spit Acid: medium range attack effective against Stygian (90% of Base damage[x2 vs Chthonian] @ 100m)
-* Spew Plasma: Short range attack Deadly for Stygian (200% of Base damage [x3 vs Chthonian] @ 15m)
-* Fire Blast: Suicide radius attack allows small creature to kill larger one (300% of Base damage [x2 vs larger creature, x2 vs Chthonian] @ 15m Radius)
-* Tunnelling: Travel underground.
-* Chrysalis: Morph into a Queen (predator only).
-* Acid Blood: Reduces Venom damage (by 50%, melee weapons that do splash-back cause 50% of the base damage back to the attacker)
-* Carapace: Reduces Spore damage (by 50%, and normal damage by 10 HP)
-* Parasite (advanced/expansion): allows a Hatchling to latch itself on and control a human host in order to wander as an apparent human survivor (the Hatchling merges with and disappears inside the human but takes control of the human character which is considered dead if played by a Player).
+* _Consume_: allows a creature to heal or grow by consuming a human corpse.
+* _Infest_: allows Hatchlings to paralyse and consume a living human and morph into a larger breed.
+* _Spit Acid_: medium range attack effective against Stygian (90% of Base damage[x2 vs Chthonian] @ 100m)
+* _Spew Plasma_: Short range attack Deadly for Stygian (200% of Base damage [x3 vs Chthonian] @ 15m)
+* _Fire Blast_: Suicide radius attack allows small creature to kill larger one (300% of Base damage [x2 vs larger creature, x2 vs Chthonian] @ 15m Radius)
+* _Tunnelling_: Travel underground.
+* _Chrysalis_: Morph into a Queen (predator only).
+* _Acid Blood_: Reduces Venom damage (by 50%, melee weapons that do splash-back cause 50% of the base damage back to the attacker)
+* _Carapace_: Reduces Spore damage (by 50%, and normal damage by 10 HP)
+* _Parasite_ (advanced/expansion): allows a Hatchling to latch itself on and control a human host in order to wander as an apparent human survivor (the Hatchling merges with and disappears inside the human but takes control of the human character which is considered dead if played by a Player).
 
 A Chthonian Queen can gradually unlock mutations, once unlocked in a given Chthonian Queen, a creature spawning from an Egg laid by this specific Queen can activate the mutation (costs Essence resource to unlock and to activate).
 
