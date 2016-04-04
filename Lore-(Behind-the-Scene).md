@@ -25,11 +25,11 @@ The Stygian creatures include :
 Stygian mutations:
 
 * _Green Salve_: healing (Heals 10HP/sec for 10 sec, multiple doses reset the timer)
-* _Sap Venom_: Slows victim and damage over time(5% of Base damage/sec for 30 sec[x2 vs Chthonian] and speed decreases by 50%, multiple doses reset the 30 sec countdown but do not stack)
-* _Fungal Venom_: Turns human victim into Fungal Zombie.(If no antidote is taken a human will turn into a fungal zombie after 120 sec even if dead,  multiple doses reduce the 120 sec countdown by 10 sec [same as Sap Venom vs Chthonian],)
-* _Stygian Venom_: Deadly for Chthonian Demons (same as Sap Venom, but Chthonians have a 50% of dropping dead per dose).
-* _Spew Spores_: short range attack Deadly for Chthonian (10% of Base damage/sec for 30 sec[x3 vs Chthonian] @ 10m, multiple doses reset the 30 sec countdown but do not stack)
-* _Spore Burst_: Suicide radius attack small creature kills larger enemy
+* _Sap Venom_: Slows victim and damage over time(5% of Base damage/sec for 30 sec[x2 vs Chthonian] and speed decreases by 50%, multiple doses reset the 30 sec countdown but do not stack, vs Stygian immune=no effet)
+* _Fungal Venom_: Turns human victim into Fungal Zombie.(If no antidote is taken a human will turn into a fungal zombie after 120 sec even if dead,  multiple doses reduce the 120 sec countdown by 10 sec, [same as Sap Venom vs Chthonian], vs Stygian immune=no effet)
+* _Stygian Venom_: Deadly for Chthonian Demons (same as Sap Venom, but [x3 vs Chthonian] instead of x2 and Chthonians have a 50% of instantly dropping dead, vs Stygian immune=no effet).
+* _Spew Spores_: short range attack Deadly for Chthonian (10% of Base damage/sec for 30 sec[x3 vs Chthonian] @ 10m, multiple doses reset the 30 sec countdown but do not stack, vs Stygian immune=no effet)
+* _Spore Burst_: Suicide radius attack small creature kills larger enemy(30% of Base damage/sec for 30 sec [x2 vs larger creature, x2 vs Chthonian, vs Stygian immune=no effet] @ 15m Radius)
 * _Fungal Growth_ : morph into a fungal growth (a fully grown fungal growth can become a Spore Colony)
 * _Spit Thorn_ : long range attack (80% of Base damage @ 200m)
 * _Secretions_: reduces acid damage (by 50%)
@@ -55,9 +55,9 @@ Chthonian Mutations:
 
 * _Consume_: allows a creature to heal or grow by consuming a human corpse.
 * _Infest_: allows Hatchlings to paralyse and consume a living human and morph into a larger breed.
-* _Spit Acid_: medium range attack effective against Stygian (90% of Base damage[x2 vs Chthonian] @ 100m)
-* _Spew Plasma_: Short range attack Deadly for Stygian (200% of Base damage [x3 vs Chthonian] @ 15m)
-* _Fire Blast_: Suicide radius attack allows small creature to kill larger one (300% of Base damage [x2 vs larger creature, x2 vs Chthonian] @ 15m Radius)
+* _Spit Acid_: medium range attack effective against Stygian (90% of Base damage[x1.5 vs Stygian] @ 100m)
+* _Spew Plasma_: Short range attack Deadly for Stygian (200% of Base damage [x2 vs Stygian, x0.5 vs Chthonian] @ 15m)
+* _Fire Blast_: Suicide radius attack allows small creature to kill larger one (300% of Base damage [x2 vs larger creature, x2 vs Stygian, x0.5 vs Chthonian] @ 15m Radius)
 * _Tunnelling_: Travel underground.
 * _Chrysalis_: Morph into a Queen (predator only).
 * _Acid Blood_: Reduces Venom damage (by 50%, melee weapons that do splash-back cause 50% of the base damage back to the attacker)
