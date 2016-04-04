@@ -38,7 +38,7 @@ Stygian mutations:
 
 A Spore Colony can gradually unlock mutations, once unlocked in a given Spore Colony, a creature spawning or merging with this specific Spore Colony can activate the mutation (costs Essence resource to unlock and to activate). Some Fungal Growth can metabolise a mutation and become more dangerous for the unwary. 
 
-Other Stygian monsters not in the game include; Spawn of Hyggdrasil, a giant ravenous tree like horror that dwells in a fog dimension and is worshiped by Stygian priests.
+Other Stygian monsters not in the game include; _Spawn of Yggdrasil_, a giant ravenous tree like horror that dwells in a fog dimension and is worshiped by Stygian priests.
 
 
 ![](http://www.terrantwilight.com/images/ChthonianSymbol.png) **CHTHONIANS**: The Chthonian faction are horrible **subterranean** arachnids and arthropods from beyond the void that were initially sighted near fallen **meteorites**. They burrow underground and often burst out of the ground when the sun sets. They are most active from the twilight of dusk to the **early night**. They are sometimes encountered near meteorite impact sites. One survivor claims he saw a meteorite stone morph into a demonic arachnid. These creatures are usually attracted to **vibrations**(running, digging), as well as artificial emissions such as **electric light** and **radio signals**, but do _not_ appear to be attracted to light from fire or natural light like bioluminescence (in the Eldritch Twilight game world setting, so far humans have not detected artificial patterns of radio signals in our galaxy, and coincidently, most of Earth's surface has ceased to do emit artificial light and radio signals shortly after the invasion, several of the largest population centres that emitted the most artificial light were decimated by asteroid impacts while others were overrun by Chthonian demons). Some Chthonian hatchlings can paralyse a human host to infest it. The infested victim morphs into an organic cocoon, from which a larger breed such as a Prowler demon emerges. These creatures are somewhat **resistant to fire** and **immune to radiation**, and are able to survive in space, but are quite **vulnerable to Stygian venom** (creatures from the infectious fog dwelling faction). Some of the Chthonian creatures can be radioactive and some can spit streams of fiery plasma.
@@ -66,6 +66,8 @@ Chthonian Mutations:
 
 A Chthonian Queen can gradually unlock mutations, once unlocked in a given Chthonian Queen, a creature spawning from an Egg laid by this specific Queen can activate the mutation (costs Essence resource to unlock and to activate).
 
-Other Chthonian monsters not in the game include; Wurm a gigantic worm-like centipede and Sand Sharks which are centipedes that are larger than a large shark, these live below ground and only emerge from the ground to attack a prey.
+Other Chthonian monsters not in the game include; _Overseers_ very tall giant arachnids walking on long legs with a long centipede like tail that reaches the ground to harvest corpses and resources, _Wurms_ a gigantic worm-like centipede and _Sand Sharks_ which are centipedes that are larger than a large shark, these live below ground and only emerge from the ground to attack a prey. _Wyrms_ are giant flying insects that can breath stream of acid, fire(plasma), _Demon Wasps_ are just a little larger than normal wasps but can make suicide attacks in which they explode on impact.
 
+
+**OTHER CREATURES**
 The unnatural events that have caused the collapse of human civilisation have also caused rifts from which other types of entities emerge into our world such as the mysterious Outsiders. In addition, the mutagenic plagues may have mutated normal animals into dire beasts.
