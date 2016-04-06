@@ -23,5 +23,5 @@
 * Sanity is slowly drained when a player is within 10m of a _corpse_ or of a _monster_.
 * Sanity is gradually regained over time when in a _Hideout_ or a _Sanctuary_.
 * Sanity is a bonus for _helpful interactions_ with other survivors. 
-* **0**: When Sanity reaches 0, interaction with other survivors is likely to be negative, no spells can be performed(because they require at least 10 sanity to cast), and the player will be subjected to occasional random _hallucinations_(noise, whispers, monster that is seen but isnt really there).  
+* **0**: When Sanity reaches 0, interaction with other survivors is likely to be negative, no spells can be performed(because they require sanity to cast), and the player will be subjected to occasional random _hallucinations_(noise, whispers, monster that is seen but isnt really there).  
 * Some Potions restore Sanity.
